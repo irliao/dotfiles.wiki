@@ -1,0 +1,3 @@
+Welcome to the dotfiles wiki!
+
+wiki in progress...
